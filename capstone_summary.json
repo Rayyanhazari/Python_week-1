@@ -1,0 +1,18 @@
+{
+    "food": {
+        "count": 1,
+        "total_revenue": 75.5
+    },
+    "electronics": {
+        "count": 1,
+        "total_revenue": 120.25
+    },
+    "pro": {
+        "count": 1,
+        "total_revenue": 149.5
+    },
+    "standard": {
+        "count": 2,
+        "total_revenue": 130.25
+    }
+}

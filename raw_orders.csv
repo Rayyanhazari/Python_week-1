@@ -1,0 +1,7 @@
+order_id,amount,status
+401,250.00,COPLETED
+402,FREE,completed
+403,75.50,  completed
+404,,completed
+405,300.00,cancelled
+406,120.25,Completed

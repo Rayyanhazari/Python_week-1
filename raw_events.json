@@ -1,0 +1,31 @@
+{
+    "source": "checkout_service",
+    "batch_date": "2026-12-12",
+    "events": [
+        {
+            "event_id":"evt_01",
+            "user":{"id":"u101","tier":"PRO"},
+            "order":{"amount":"149.50","status":"completed"}
+        },
+        {
+            "event_id":"evt_02",
+            "user":{"id": "u102","tier": "free"},
+            "order":{"amount":"invalid","status":"completed"}
+        },
+        {
+            "event_id":"evt_03",
+            "user": {"id": "u103","tier":"Pro"},
+            "order":{"amount": "45.00","status":"cancelled"}
+        },
+        {
+            "event_id":"evt_04",
+            "user":{"id":"u104","tier":"standard"},
+            "order":{"amount":"80.25","status":"completed"}
+        },
+        {
+            "event_id":"evt_05",
+            "user":{"id":"u105","tier":"standard"},
+            "order":{"amount":"50.00","status":"completed"}
+        }
+    ]
+}
